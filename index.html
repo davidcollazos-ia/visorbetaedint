@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visor Federado - Catálogo EDINT</title>
+    
+    <!-- Leaflet e infraestructura de Clústeres -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
+    
+    <style>
+        /* Tipografía e identidad visual alineada con EDINT / SEGITTUR */
+        body { margin: 0; padding: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #F8F9FA; display: flex; overflow: hidden; }
+        #map { width: 100vw; height: 100vh; z-index: 1; }
+        
+        /* Panel Lateral Izquierdo de Filtros Corporativo Colapsable */
+        .sidebar-filters {
+            position: absolute; top: 20px; left: 20px; z-index: 1000;
+            width: 340px; max-height: 85vh;
+            background: #FFFFFF;
+            border-radius: 6px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid #0056B3;
+            display: flex; flex-direction: column;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+            transform-origin: left top;
+        }
+        .sidebar-filters.collapsed-sidebar {
+            transform: translateX(-360px);
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        /* Botón flotante para abrir el panel cuando está cerrado */
+        .btn-open-sidebar {
+            position: absolute; top: 20px; left: 20px; z-index: 999;
+            background: #002D62; color: white; border: none;
+            padding: 10px 14px; border-radius: 4px; cursor: pointer;
+            font-weight: 600; font-size: 13px; box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            display: none; align-items: center; gap: 6px;
+        }
+        .btn-open-sidebar:hover { background: #0056B3; }
+        
+        .sidebar-header { padding: 18px 20px; background-color: #FFFFFF; border-bottom: 1px solid #E9ECEF; position: relative; }
+        .sidebar-header h1 { margin: 0; font-size: 18px; font-weight: 700; color: #002D62; letter-spacing: -0.3px; padding-right: 25px; }
+        .sidebar-header p { margin: 4px 0 0 0; font-size: 12px; color: #6C757D; font-weight: 400; }
+        
+        /* Botón de cerrar dentro del panel */
+        .btn-close-sidebar {
+            position: absolute; top: 16px; right: 15px;
+            background: none; border: none; font-size: 18px; color: #6C757D;
+            cursor: pointer; padding: 0; line-height: 1;
+        }
+        .btn-close-sidebar:hover { color: #212529; }
+        
+        .filters-container { overflow-y: auto; padding: 15px; background: #FFFFFF; }
+        
+        /* Bloques Colapsables */
+        .collapsible-block { border: 1px solid #E9ECEF; border-radius: 4px; margin-bottom: 12px; background: #FFFFFF; }
+        .collapsible-trigger {
+            padding: 12px 16px; background: #F8F9FA; font-size: 13px; font-weight: 600; 
+            color: #212529; cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+            user-select: none;
+        }
+        .collapsible-trigger:hover { background: #E6F0FA; color: #0056B3; }
+        .collapsible-content { padding: 12px 16px; display: block; max-height: 220px; overflow-y: auto; border-top: 1px solid #E9ECEF; background: #FFFFFF; }
+        .collapsible-block.collapsed .collapsible-content { display: none; }
+        .collapsible-trigger::after { content: '▼'; font-size: 10px; color: #6C757D; transition: transform 0.2s; }
+        .collapsible-block.collapsed .collapsible-trigger::after { content: '▲'; }
+
+        /* Acciones en bloque (Seleccionar / Desmarcar todos) */
+        .bulk-actions { display: flex; gap: 10px; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px dashed #E9ECEF; }
+        .btn-bulk { background: none; border: none; color: #0056B3; font-size: 11px; font-weight: 600; cursor: pointer; padding: 0; }
+        .btn-bulk:hover { text-decoration: underline; color: #002D62; }
+
+        /* Checkboxes e ítems */
+        .filter-item { display: flex; align-items: center; margin-bottom: 10px; font-size: 12.5px; color: #495057; cursor: pointer; transition: color 0.2s; }
+        .filter-item:hover { color: #0056B3; }
+        .filter-item input { margin-right: 10px; cursor: pointer; accent-color: #0056B3; }
+        
+        /* Banner de Sugerencia */
+        .info-banner {
+            position: absolute; top: 20px; left: 380px; z-index: 998;
+            background: rgba(0, 45, 98, 0.9); color: #FFFFFF;
+            padding: 10px 18px; border-radius: 4px; font-size: 12px; font-weight: 400;
+            backdrop-filter: blur(4px); box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+            pointer-events: none; border-left: 3px solid #0056B3;
+            display: flex; align-items: center; gap: 8px;
+            transition: left 0.3s ease;
+        }
+
+        /* Marcador base estándar institucional */
+        .default-dot-marker {
+            background: #0056B3; border: 2px solid #FFFFFF; border-radius: 50%;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.25); cursor: pointer;
+            transition: transform 0.15s ease-in-out;
+        }
+        .default-dot-marker:hover { transform: scale(1.15); }
+        
+        .pie-chart-marker { border-radius: 50%; box-shadow: 0 4px 10px rgba(0,0,0,0.3); border: 2px solid #FFFFFF; cursor: pointer; z-index: 9999 !important; }
+        
+        /* Estilos de la Leyenda del Gráfico en los Popups */
+        .popup-container { max-height: 340px; overflow-y: auto; min-width: 320px; padding-right: 5px; }
+        .popup-title { font-size: 15px; font-weight: 700; color: #002D62; border-bottom: 2px solid #E9ECEF; padding-bottom: 8px; margin-bottom: 10px; position: sticky; top: 0; background: white; z-index: 10; }
+        
+        .pie-legend-box {
+            background: #F8F9FA; border: 1px solid #E9ECEF; border-radius: 4px;
+            padding: 10px; margin-bottom: 12px; font-size: 11px;
+        }
+        .pie-legend-title { font-weight: 700; color: #002D62; margin-bottom: 6px; font-size: 11.5px; }
+        .pie-legend-items { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+        .pie-legend-item { display: flex; align-items: center; gap: 6px; color: #495057; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
+        .legend-color-bullet { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+
+        .activo-item { background: #FFFFFF; border: 1px solid #E9ECEF; border-radius: 4px; padding: 12px; margin-bottom: 10px; font-size: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.02); }
+        .activo-titulo { font-weight: 700; color: #212529; margin-bottom: 6px; line-height: 1.3; }
+        .badge { display: inline-block; padding: 3px 8px; background: #E6F0FA; color: #0056B3; border-radius: 3px; font-size: 10px; font-weight: 600; margin-right: 5px; margin-bottom: 5px; }
+        .btn-detalle { display: inline-block; margin-top: 10px; color: #0056B3; text-decoration: none; font-weight: 600; font-size: 11.5px; }
+        .btn-detalle:hover { text-decoration: underline; color: #002D62; }
+
+        .leaflet-popup-content-wrapper { border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+
+    <!-- Botón flotante para recuperar el panel -->
+    <button class="btn-open-sidebar" id="btnOpenSidebar" onclick="toggleSidebar(false)">
+        📊 Mostrar Filtros
+    </button>
+
+    <div class="info-banner" id="infoBanner">
+        <span>💡</span> Usa el zoom para desglosar clústeres. Pasa el ratón por los marcadores sueltos para ver sus categorías.
+    </div>
+
+    <div class="sidebar-filters" id="sidebarFilters">
+        <div class="sidebar-header">
+            <h1>Catálogo EDINT</h1>
+            <p>Espacio de Datos de Infraestructuras Digitales</p>
+            <button class="btn-close-sidebar" onclick="toggleSidebar(true)" title="Ocultar Panel">✕</button>
+        </div>
+        <div class="filters-container">
+            <div class="collapsible-block" id="block-entidades">
+                <div class="collapsible-trigger" onclick="toggleBlock('block-entidades')">Filtrar por Entidades</div>
+                <div class="collapsible-content">
+                    <div class="bulk-actions">
+                        <button class="btn-bulk" onclick="bulkSelect('entidades', true)">Marcar todos</button>
+                        <button class="btn-bulk" onclick="bulkSelect('entidades', false)">Desmarcar todos</button>
+                    </div>
+                    <div id="lista-filtro-entidades"></div>
+                </div>
+            </div>
+            <div class="collapsible-block" id="block-categorias">
+                <div class="collapsible-trigger" onclick="toggleBlock('block-categorias')">Filtrar por Categorías</div>
+                <div class="collapsible-content">
+                    <div class="bulk-actions">
+                        <button class="btn-bulk" onclick="bulkSelect('categorias', true)">Marcar todos</button>
+                        <button class="btn-bulk" onclick="bulkSelect('categorias', false)">Desmarcar todos</button>
+                    </div>
+                    <div id="lista-filtro-categorias"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script>
+
+    <script>
+        const map = L.map('map', { zoomControl: false }).setView([40.4167, -3.7037], 6);
+        L.control.zoom({ position: 'bottomright' }).addTo(map);
+
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+            attribution: '&copy; OpenStreetMap &copy; CARTO',
+            maxZoom: 20
+        }).addTo(map);
+
+        const rutaIndice = 'detalles_geocoding/indice_geocodificado_ok.json';
+        const urlBasePortal = 'https://edintfemp.eds.segittur.es/catalogue/offer-details/';
+
+        let todosLosPublicadores = [];
+        let marcadoresMap = new Map(); 
+        let entidadesSeleccionadas = new Set();
+        let categoriasSeleccionadas = new Set();
+        let listaGlobalCategorias = [];
+        let estadisticasPublicadores = {}; 
+        let maxActivosEnUnPublicador = 1;
+
+        const clusterGroup = L.markerClusterGroup({
+            spiderfyOnMaxZoom: true,
+            showCoverageOnHover: false,
+            zoomToBoundsOnClick: true
+        });
+        map.addLayer(clusterGroup);
+
+        // Controladores para contraer y desplegar el panel completo
+        function toggleSidebar(collapse) {
+            const sidebar = document.getElementById('sidebarFilters');
+            const btnOpen = document.getElementById('btnOpenSidebar');
+            const banner = document.getElementById('infoBanner');
+            
+            if (collapse) {
+                sidebar.classList.add('collapsed-sidebar');
+                btnOpen.style.display = 'flex';
+                banner.style.left = '160px';
+            } else {
+                sidebar.classList.remove('collapsed-sidebar');
+                btnOpen.style.display = 'none';
+                banner.style.left = '380px';
+            }
+        }
+
+        function toggleBlock(id) {
+            document.getElementById(id).classList.toggle('collapsed');
+        }
+
+        const coloresCategorias = ["#0056B3", "#10B981", "#F59E0B", "#EF4444", "#6366F1", "#EC4899", "#14B8A6", "#F97316", "#64748B"];
+
+        // Lógica de marcas y desmarcas automáticas en bloque
+        function bulkSelect(tipo, checkAll) {
+            if (tipo === 'entidades') {
+                const checkboxes = document.querySelectorAll('#lista-filtro-entidades input');
+                checkboxes.forEach(cb => {
+                    cb.checked = checkAll;
+                    if (checkAll) entidadesSeleccionadas.add(cb.value);
+                    else entidadesSeleccionadas.delete(cb.value);
+                });
+            } else if (tipo === 'categorias') {
+                const checkboxes = document.querySelectorAll('#lista-filtro-categorias input');
+                checkboxes.forEach(cb => {
+                    cb.checked = checkAll;
+                    if (checkAll) categoriasSeleccionadas.add(cb.value);
+                    else categoriasSeleccionadas.delete(cb.value);
+                });
+            }
+            renderizarMarcadores();
+        }
+
+        fetch(rutaIndice)
+            .then(res => res.json())
+            .then(publicadores => {
+                todosLosPublicadores = publicadores;
+                
+                const promesasCategorias = publicadores.map(pub => {
+                    entidadesSeleccionadas.add(pub.nombre);
+                    estadisticasPublicadores[pub.nombre] = {};
+                    
+                    if (pub.total_productos > maxActivosEnUnPublicador) {
+                        maxActivosEnUnPublicador = pub.total_productos;
+                    }
+                    
+                    return fetch(`detalles_geocoding/geojson_por_empresa/${pub.archivo}`)
+                        .then(res => res.json())
+                        .then(data => {
+                            if(data && data.features) {
+                                data.features.forEach(feat => {
+                                    if (feat.properties && feat.properties.categorias) {
+                                        const cats = Array.isArray(feat.properties.categorias) ? feat.properties.categorias : [feat.properties.categorias];
+                                        cats.forEach(c => {
+                                            if(c) {
+                                                categoriasSeleccionadas.add(c);
+                                                estadisticasPublicadores[pub.nombre][c] = (estadisticasPublicadores[pub.nombre][c] || 0) + 1;
+                                            }
+                                        });
+                                    }
+                                });
+                            }
+                        })
+                        .catch(err => console.warn(`Aviso: No se pudo procesar el archivo de ${pub.nombre}.`));
+                });
+
+                Promise.all(promesasCategorias).then(() => {
+                    listaGlobalCategorias = Array.from(categoriasSeleccionadas).sort();
+                    generarInterfazFiltros();
+                    renderizarMarcadores();
+                });
+            })
+            .catch(err => console.error("Error cargando el índice:", err));
+
+        function generarInterfazFiltros() {
+            const containerEntidades = document.getElementById('lista-filtro-entidades');
+            containerEntidades.innerHTML = "";
+            todosLosPublicadores.forEach(pub => {
+                const label = document.createElement('label');
+                label.className = 'filter-item';
+                label.innerHTML = `<input type="checkbox" checked value="${pub.nombre}" onchange="filtrarEntidad(this)"> ${pub.nombre}`;
+                containerEntidades.appendChild(label);
+            });
+
+            const containerCategorias = document.getElementById('lista-filtro-categorias');
+            containerCategorias.innerHTML = "";
+            listaGlobalCategorias.forEach(cat => {
+                const label = document.createElement('label');
+                label.className = 'filter-item';
+                label.innerHTML = `<input type="checkbox" checked value="${cat}" onchange="filtrarCategoria(this)"> ${cat}`;
+                containerCategorias.appendChild(label);
+            });
+        }
+
+        function crearIconoTartaCSS(nombrePub, sumaTotal) {
+            let acumuladoPorcentaje = 0;
+            let gradienteCampos = [];
+
+            listaGlobalCategorias.forEach((cat, index) => {
+                const totalCategoria = estadisticasPublicadores[nombrePub][cat] || 0;
+                
+                if (categoriasSeleccionadas.has(cat) && totalCategoria > 0) {
+                    const porcentaje = (totalCategoria / sumaTotal) * 100;
+                    const color = coloresCategorias[index % coloresCategorias.length];
+                    
+                    gradienteCampos.push(`${color} ${acumuladoPorcentaje}% ${(acumuladoPorcentaje + porcentaje)}%`);
+                    acumuladoPorcentaje += porcentaje;
+                }
+            });
+
+            const diametro = 26 + ((sumaTotal / maxActivosEnUnPublicador) * 34);
+            const estiloGradiente = gradienteCampos.join(', ');
+
+            return L.divIcon({
+                className: 'pie-chart-marker',
+                html: `<div style="width:${diametro}px; height:${diametro}px; border-radius:50%; background: conic-gradient(${estiloGradiente});"></div>`,
+                iconSize: [diametro, diametro],
+                iconAnchor: [diametro/2, diametro/2]
+            });
+        }
+
+        function crearIconoEstandar() {
+            return L.divIcon({
+                className: 'default-dot-marker',
+                html: '',
+                iconSize: [14, 14],
+                iconAnchor: [7, 7]
+            });
+        }
+
+        function renderizarMarcadores() {
+            todosLosPublicadores.forEach(pub => {
+                if (!pub.coordenadas) return;
+
+                const entidadActiva = entidadesSeleccionadas.has(pub.nombre);
+                let sumaActivosFiltrados = 0;
+
+                listaGlobalCategorias.forEach(cat => {
+                    if (categoriasSeleccionadas.has(cat)) {
+                        sumaActivosFiltrados += (estadisticasPublicadores[pub.nombre][cat] || 0);
+                    }
+                });
+
+                if (entidadActiva && sumaActivosFiltrados > 0) {
+                    const iconoEstandar = crearIconoEstandar();
+                    const iconoTarta = crearIconoTartaCSS(pub.nombre, sumaActivosFiltrados);
+
+                    if (marcadoresMap.has(pub.nombre)) {
+                        const marcadorExistente = marcadoresMap.get(pub.nombre);
+                        if (!marcadorExistente.isHovered) {
+                            marcadorExistente.setIcon(iconoEstandar);
+                        }
+                    } else {
+                        const latLng = [pub.coordenadas[1], pub.coordenadas[0]];
+                        const chartMarker = L.marker(latLng, { icon: iconoEstandar });
+                        chartMarker.isHovered = false;
+
+                        chartMarker.on('mouseover', function () {
+                            this.isHovered = true;
+                            this.setIcon(iconoTarta);
+                        });
+
+                        chartMarker.on('mouseout', function () {
+                            this.isHovered = false;
+                            this.setIcon(iconoEstandar);
+                        });
+
+                        const popupContenedor = document.createElement('div');
+                        popupContenedor.className = 'popup-container';
+                        popupContenedor.innerHTML = `<strong>${pub.nombre}</strong><br><span style="color:#6C757D; font-style:italic;">Cargando activos...</span>`;
+                        chartMarker.bindPopup(popupContenedor);
+
+                        chartMarker.on('click', () => {
+                            fetch(`detalles_geocoding/geojson_por_empresa/${pub.archivo}`)
+                                .then(res => res.json())
+                                .then(data => {
+                                    let html = `<div class="popup-title">${pub.nombre}</div>`;
+                                    
+                                    // CONSTRUCCIÓN DE LA LEYENDA DEL GRÁFICO
+                                    let itemsLeyendaHtml = '';
+                                    listaGlobalCategorias.forEach((cat, index) => {
+                                        const totalCategoria = estadisticasPublicadores[pub.nombre][cat] || 0;
+                                        if (categoriasSeleccionadas.has(cat) && totalCategoria > 0) {
+                                            const color = coloresCategorias[index % coloresCategorias.length];
+                                            itemsLeyendaHtml += `
+                                                <div class="pie-legend-item" title="${cat}">
+                                                    <span class="legend-color-bullet" style="background: ${color};"></span>
+                                                    <span><b>${totalCategoria}</b> ${cat}</span>
+                                                </div>`;
+                                        }
+                                    });
+
+                                    if(itemsLeyendaHtml !== '') {
+                                        html += `
+                                            <div class="pie-legend-box">
+                                                <div class="pie-legend-title">Distribución por categorías:</div>
+                                                <div class="pie-legend-items">${itemsLeyendaHtml}</div>
+                                            </div>`;
+                                    }
+
+                                    // LISTADO DE ACTIVOS
+                                    data.features.forEach(feat => {
+                                        const p = feat.properties;
+                                        if (!p.titulo && feat.geometry && feat.geometry.type === 'Point') return;
+
+                                        let productoVisible = false;
+                                        if (p.categorias) {
+                                            const catsProd = Array.isArray(p.categorias) ? p.categorias : [p.categorias];
+                                            for(let cp of catsProd) {
+                                                if(categoriasSeleccionadas.has(cp)) { productoVisible = true; break; }
+                                            }
+                                        } else {
+                                            productoVisible = true;
+                                        }
+
+                                        if (!productoVisible) return;
+
+                                        let urlDetalle = p.id_urn ? `${urlBasePortal}${encodeURIComponent(p.id_urn)}` : '#';
+                                        let badges = '';
+                                        if(p.categorias) {
+                                            const cats = Array.isArray(p.categorias) ? p.categorias : [p.categorias];
+                                            cats.forEach(c => {
+                                                const idxColor = listaGlobalCategorias.indexOf(c);
+                                                const colorBnt = coloresCategorias[idxColor % coloresCategorias.length] || '#0056B3';
+                                                badges += `<span class="badge" style="background:${colorBnt}15; color:${colorBnt}; border: 1px solid ${colorBnt}30;">${c}</span>`;
+                                            });
+                                        }
+
+                                        html += `
+                                            <div class="activo-item">
+                                                <div class="activo-titulo">${p.titulo || 'Activo de Datos'}</div>
+                                                <div style="color:#6C757D; font-size:11px;">Estado: <b style="color: #10B981;">${p.estado_registro || 'PUBLISHED'}</b></div>
+                                                <div style="margin-top: 8px;">${badges}</div>
+                                                <a href="${urlDetalle}" target="_blank" class="btn-detalle">Ver detalle en catálogo →</a>
+                                            </div>`;
+                                    });
+
+                                    popupContenedor.innerHTML = html;
+                                });
+                        });
+
+                        clusterGroup.addLayer(chartMarker);
+                        marcadoresMap.set(pub.nombre, chartMarker);
+                    }
+                } else {
+                    if (marcadoresMap.has(pub.nombre)) {
+                        clusterGroup.removeLayer(marcadoresMap.get(pub.nombre));
+                        marcadoresMap.delete(pub.nombre);
+                    }
+                }
+            });
+        }
+
+        function filtrarEntidad(cb) {
+            if (cb.checked) entidadesSeleccionadas.add(cb.value);
+            else entidadesSeleccionadas.delete(cb.value);
+            renderizarMarcadores();
+        }
+
+        function filtrarCategoria(cb) {
+            if (cb.checked) categoriasSeleccionadas.add(cb.value);
+            else categoriasSeleccionadas.delete(cb.value);
+            renderizarMarcadores();
+        }
+    </script>
+</body>
+</html>
