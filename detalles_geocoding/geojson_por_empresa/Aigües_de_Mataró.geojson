@@ -1,0 +1,31 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 1,
+                "id_urn": "urn:uuid:1f5965ea-f14c-4caf-83c8-322f658b1535",
+                "titulo": "Consumo de agua diario de Mataró por sectores",
+                "productor": "Aigües de Mataró",
+                "categorias": [
+                    "Public Sector",
+                    "Energy"
+                ],
+                "palabras_clave": [
+                    "Consumo de agua"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}

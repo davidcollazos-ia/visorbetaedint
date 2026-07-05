@@ -1,0 +1,223 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 34,
+                "id_urn": "urn:uuid:7df4135e-2a53-48fc-8420-20de396839e4",
+                "titulo": "Consumo eléctrico mensual por franjas horarias del alumbrado público",
+                "productor": "AJUNTAMENT DE MATARÓ",
+                "categorias": [
+                    "Energy"
+                ],
+                "palabras_clave": [
+                    "iluminación urbana",
+                    "alumbrado público",
+                    "energía",
+                    "eficiencia energética",
+                    "consumo mensual",
+                    "electricidad",
+                    "consumo eléctrico"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 48,
+                "id_urn": "urn:uuid:5d926d7e-3754-4bed-9e13-bfe098a1802b",
+                "titulo": "Actividades económicas comercio  hostelería y servicios en planta baja de Mataró",
+                "productor": "AJUNTAMENT DE MATARÓ",
+                "categorias": [
+                    "Commerce",
+                    "Economy"
+                ],
+                "palabras_clave": [
+                    "restauración",
+                    "comercios",
+                    "planta baja",
+                    "barrios",
+                    "manzanas urbanas",
+                    "servicios",
+                    "locales",
+                    "establecimientos",
+                    "actividades económicas",
+                    "prospección comercial"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 49,
+                "id_urn": "urn:uuid:8639cfa5-71c8-4eb4-bafe-263fef16aa2a",
+                "titulo": "Densidad de población por manzanas urbanas a 1 de enero del año actual",
+                "productor": "AJUNTAMENT DE MATARÓ",
+                "categorias": [
+                    "Demography",
+                    "Urban Planning and Infrastructures"
+                ],
+                "palabras_clave": [
+                    "padron",
+                    "poblacion",
+                    "densidad",
+                    "superficie",
+                    "indicadores urbanos",
+                    "territorio",
+                    "distribución poblacional",
+                    "manzanas urbanas"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 50,
+                "id_urn": "urn:uuid:eb49809c-15c5-4523-a3a8-8f877d449171",
+                "titulo": "Registros personas empadronadas a 1 de enero del año actual",
+                "productor": "AJUNTAMENT DE MATARÓ",
+                "categorias": [
+                    "Demography"
+                ],
+                "palabras_clave": [
+                    "demografia",
+                    "habitantes",
+                    "barrios",
+                    "padron",
+                    "poblacion",
+                    "secciones censales"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 61,
+                "id_urn": "urn:uuid:2eca427e-89e3-4d31-afa7-2d8cf06d2709",
+                "titulo": "Recursos estadísticos de las estaciones meteorológicas de la ciudad de Mataró",
+                "productor": "AJUNTAMENT DE MATARÓ",
+                "categorias": [
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "temperatura",
+                    "irradiación",
+                    "precipitacions",
+                    "estacion",
+                    "lluvia",
+                    "humedad",
+                    "meteo"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 62,
+                "id_urn": "urn:uuid:221f2214-e2fa-4c3c-8c35-be834dcf3841",
+                "titulo": "Accesos de vehiculos a zona sensible",
+                "productor": "AJUNTAMENT DE MATARÓ",
+                "categorias": [
+                    "Transport"
+                ],
+                "palabras_clave": [
+                    "movilidad",
+                    "vehiculos",
+                    "acceso restringido",
+                    "matriculas"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 65,
+                "id_urn": "urn:uuid:11ed6a31-2321-498a-8e51-514d13ae03c9",
+                "titulo": "Registro geolocalizado de comunicaciones ciudadanas sobre plagas de Mataró",
+                "productor": "AJUNTAMENT DE MATARÓ",
+                "categorias": [
+                    "Health",
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "Quejas",
+                    "salud pública",
+                    "buzón ciudadano",
+                    "plagas",
+                    "incidencias"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}

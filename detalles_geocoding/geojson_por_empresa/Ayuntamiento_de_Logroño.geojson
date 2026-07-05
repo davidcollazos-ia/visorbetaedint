@@ -1,0 +1,59 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.44555,
+                    42.465
+                ]
+            },
+            "properties": {
+                "id_interno": 21,
+                "id_urn": "urn:uuid:88db2084-0842-413e-85d1-711c05bcc2ca",
+                "titulo": "Número de personas que participan en procesos de selección/cursos",
+                "productor": "Ayuntamiento de Logroño",
+                "categorias": [
+                    "Empleo"
+                ],
+                "palabras_clave": [
+                    "Logroño",
+                    "empleo",
+                    "curso"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -2.44555,
+                    42.465
+                ]
+            },
+            "properties": {
+                "id_interno": 22,
+                "id_urn": "urn:uuid:b338d1b4-f76c-4ee3-8bfe-8867857f7406",
+                "titulo": "Número de personas que solicitan formación",
+                "productor": "Ayuntamiento de Logroño",
+                "categorias": [
+                    "Employment"
+                ],
+                "palabras_clave": [
+                    "Logroño",
+                    "empleo",
+                    "formación"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}

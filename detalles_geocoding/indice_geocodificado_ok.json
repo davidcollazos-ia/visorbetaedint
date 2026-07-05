@@ -1,0 +1,92 @@
+[
+    {
+        "nombre": "Aigües de Mataró",
+        "archivo": "Aigües_de_Mataró.geojson",
+        "coordenadas": [
+            2.4286675,
+            41.5440861
+        ],
+        "total_productos": 1
+    },
+    {
+        "nombre": "AJUNTAMENT DE MATARÓ",
+        "archivo": "AJUNTAMENT_DE_MATARÓ.geojson",
+        "coordenadas": [
+            2.4448946,
+            41.539828
+        ],
+        "total_productos": 7
+    },
+    {
+        "nombre": "Ayuntamiento de A Coruña",
+        "archivo": "Ayuntamiento_de_A_Coruña.geojson",
+        "coordenadas": [
+            -8.3958268,
+            43.3714856
+        ],
+        "total_productos": 1
+    },
+    {
+        "nombre": "Ayuntamiento de Jerez de la Frontera",
+        "archivo": "Ayuntamiento_de_Jerez_de_la_Frontera.geojson",
+        "coordenadas": [
+            -5.9885927,
+            36.6437378
+        ],
+        "total_productos": 15
+    },
+    {
+        "nombre": "Ayuntamiento de Logroño",
+        "archivo": "Ayuntamiento_de_Logroño.geojson",
+        "coordenadas": [
+            -2.4390509,
+            42.4659727
+        ],
+        "total_productos": 2
+    },
+    {
+        "nombre": "Diputación de Badajoz",
+        "archivo": "Diputación_de_Badajoz.geojson",
+        "coordenadas": [
+            -6.3342164,
+            38.5545578
+        ],
+        "total_productos": 10
+    },
+    {
+        "nombre": "Ajuntament de Alcoi",
+        "archivo": "Ajuntamentd039Alcoi.geojson",
+        "coordenadas": [-0.4735, 38.6975],
+        "total_productos": 6
+    },
+    {
+        "nombre": "Ayuntamiento de Málaga",
+        "archivo": "AyuntamientodeMálaga.geojson",
+        "coordenadas": [-4.4196, 36.7213],
+        "total_productos": 2
+    },
+    {
+        "nombre": "Anphis Servicios de Ingeniería y Tecnología Aplicada SL",
+        "archivo": "Anphis_Servicios_de_IngenierÍa_y_Tecnología_Aplicada_SL.geojson",
+        "coordenadas": [-3.6826, 40.4357],
+        "total_productos": 1
+    },
+    {
+        "nombre": "INTELLIGENT ATLAS SL",
+        "archivo": "INTELLIGENTATLASSL.geojson",
+        "coordenadas": [-3.6795, 40.4339],
+        "total_productos": 1
+    },
+    {
+        "nombre": "NOMMON SOLUTIONS AND TECHNOLOGIES SL",
+        "archivo": "NOMMON_SOLUTIONS_AND_TECHNOLOGIES_SL.geojson",
+        "coordenadas": [-3.6782, 40.4246],
+        "total_productos": 12
+    },
+    {
+        "nombre": "Nunsys SA",
+        "archivo": "Nunsys_SA.geojson",
+        "coordenadas": [-0.4079, 39.4925],
+        "total_productos": 1
+    }
+]

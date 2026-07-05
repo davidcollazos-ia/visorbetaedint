@@ -1,0 +1,369 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 36,
+                "id_urn": "urn:uuid:44fd8163-15e0-4bc0-a53a-66b6a8d9a300",
+                "titulo": "Matrices de viajes",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Transport"
+                ],
+                "palabras_clave": [
+                    "Movilidad",
+                    "Transporte",
+                    "Viajes",
+                    "Matrices OD",
+                    "Patrones",
+                    "Comportamiento"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 37,
+                "id_urn": "urn:uuid:5483bdb2-8818-453f-aa68-24d850a30022",
+                "titulo": "Presencia de la población",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Tourism",
+                    "Economy",
+                    "Urban Planning and Infrastructures"
+                ],
+                "palabras_clave": [
+                    "Turismo",
+                    "Datos de telefonía móvil",
+                    "Actividad",
+                    "Presencia",
+                    "Datos",
+                    "Afluencia"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 38,
+                "id_urn": "urn:uuid:5b35715f-c7f4-4dfc-bef4-99794094de05",
+                "titulo": "Migraciones residenciales",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Demography",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Datos de telefonía móvil",
+                    "Residencia",
+                    "Migración",
+                    "Nacionales"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 39,
+                "id_urn": "urn:uuid:ef925cb4-cc26-44fe-b959-e0ff9bcaf917",
+                "titulo": "Matrices de viajes",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Transport"
+                ],
+                "palabras_clave": [
+                    "Movilidad",
+                    "Transporte",
+                    "Viajes",
+                    "Matrices OD",
+                    "Patrones",
+                    "Comportamiento"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 40,
+                "id_urn": "urn:uuid:9b8e3a7d-6c2d-4e50-a3e1-199f9af3e271",
+                "titulo": "Migraciones residenciales",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Demography",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Datos de telefonía móvil",
+                    "Residencia",
+                    "Migración",
+                    "Nacionales"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 41,
+                "id_urn": "urn:uuid:8ca70092-a4da-4bdb-9521-26fabaa3f825",
+                "titulo": "Presencia de la población",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Tourism",
+                    "Economy",
+                    "Urban Planning and Infrastructures"
+                ],
+                "palabras_clave": [
+                    "Turismo",
+                    "Datos de telefonía móvil",
+                    "Actividad",
+                    "Presencia",
+                    "Datos",
+                    "Afluencia"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 42,
+                "id_urn": "urn:uuid:e87b627e-f86d-40e1-8b02-85dff8932d71",
+                "titulo": "Migraciones residenciales",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Demography",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Datos de telefonía móvil",
+                    "Residencia",
+                    "Migración",
+                    "Nacionales"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 43,
+                "id_urn": "urn:uuid:5f8013ab-b027-4623-a0ce-b346e1c64586",
+                "titulo": "Matrices de viajes",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Transport"
+                ],
+                "palabras_clave": [
+                    "Movilidad",
+                    "Transporte",
+                    "Viajes",
+                    "Matrices OD",
+                    "Patrones",
+                    "Comportamiento"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 44,
+                "id_urn": "urn:uuid:c879260f-ca0b-403d-9797-78fdb5c738fa",
+                "titulo": "Presencia de la población",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Tourism",
+                    "Economy",
+                    "Urban Planning and Infrastructures"
+                ],
+                "palabras_clave": [
+                    "Turismo",
+                    "Datos de telefonía móvil",
+                    "Actividad",
+                    "Presencia",
+                    "Datos",
+                    "Afluencia"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 45,
+                "id_urn": "urn:uuid:c2739a33-12e1-4454-903f-904eeb5c9776",
+                "titulo": "Matrices de viajes",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Transport"
+                ],
+                "palabras_clave": [
+                    "Movilidad",
+                    "Transporte",
+                    "Viajes",
+                    "Matrices OD",
+                    "Patrones",
+                    "Comportamiento"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 46,
+                "id_urn": "urn:uuid:8960d248-f31f-4aa5-a22d-1a77a5f9dbd6",
+                "titulo": "Migraciones residenciales",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Demography",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Datos de telefonía móvil",
+                    "Residencia",
+                    "Migración",
+                    "Nacionales"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 47,
+                "id_urn": "urn:uuid:5b7e06d9-ba5e-4593-9999-a44eb0a58f94",
+                "titulo": "Presencia de la población",
+                "productor": "NOMMON SOLUTIONS AND TECHNOLOGIES, S.L.",
+                "categorias": [
+                    "Tourism",
+                    "Economy",
+                    "Urban Planning and Infrastructures"
+                ],
+                "palabras_clave": [
+                    "Turismo",
+                    "Datos de telefonía móvil",
+                    "Actividad",
+                    "Presencia",
+                    "Datos",
+                    "Afluencia"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}

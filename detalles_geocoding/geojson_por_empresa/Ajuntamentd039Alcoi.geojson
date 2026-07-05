@@ -1,0 +1,170 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 79,
+                "id_urn": "urn:uuid:f08c3d83-1696-4ec9-bdd7-f2f1947563d9",
+                "titulo": "Calidad del aire Trimestre 3 2025 - Ciudad de Alcoy",
+                "productor": "Ajuntamentd039Alcoi",
+                "categorias": [
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "Alcoi",
+                    "Calidad del aire",
+                    "Gases",
+                    "Partículas"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 80,
+                "id_urn": "urn:uuid:d5151bbc-23f6-4252-8fec-ad5ca26777c1",
+                "titulo": "Calidad del aire Trimestre 2 2025 - Ciudad de Alcoy",
+                "productor": "Ajuntamentd039Alcoi",
+                "categorias": [
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "Alcoi",
+                    "Calidad del aire",
+                    "Gases",
+                    "Partículas"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 81,
+                "id_urn": "urn:uuid:718fa329-40f0-4b47-ae89-bc500c88832f",
+                "titulo": "Calidad del aire Trimestre 1 2025 - Ciudad de Alcoy",
+                "productor": "Ajuntamentd039Alcoi",
+                "categorias": [
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "Alcoi",
+                    "Calidad del aire",
+                    "Gases",
+                    "Partículas"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 82,
+                "id_urn": "urn:uuid:06e2a157-70ab-45f9-b686-77139c21bb52",
+                "titulo": "Entradas y salidas de vehículos en tiempo real - Ciudad de Alcoy",
+                "productor": "Ajuntamentd039Alcoi",
+                "categorias": [
+                    "Transport"
+                ],
+                "palabras_clave": [
+                    "Alcoi",
+                    "Tráfico"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 83,
+                "id_urn": "urn:uuid:d9b67134-e47a-448a-b2dd-f58a991b65db",
+                "titulo": "Líneas de autobús - Ciudad de Alcoy",
+                "productor": "Ajuntamentd039Alcoi",
+                "categorias": [
+                    "Transport",
+                    "Public Sector"
+                ],
+                "palabras_clave": [
+                    "Alcoi",
+                    "Autobuses",
+                    "Transporte público"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 84,
+                "id_urn": "urn:uuid:27b9507d-d991-45f3-83c9-1b3754257c72",
+                "titulo": "Hoteles - Ciudad de Alcoy",
+                "productor": "Ajuntamentd039Alcoi",
+                "categorias": [
+                    "Tourism"
+                ],
+                "palabras_clave": [
+                    "Turismo",
+                    "Hotel",
+                    "Alcoi"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}

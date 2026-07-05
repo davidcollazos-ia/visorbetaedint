@@ -1,0 +1,61 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 85,
+                "id_urn": "urn:uuid:3e5f4173-561a-4604-b03c-d7367de63130",
+                "titulo": "Paradas de taxi",
+                "productor": "AyuntamientodeMálaga",
+                "categorias": [
+                    "Transport"
+                ],
+                "palabras_clave": [
+                    "Movilidad",
+                    "Málaga",
+                    "Taxi"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 86,
+                "id_urn": "urn:uuid:52db9a9f-67ca-4ca7-87e6-a3927a567dd3",
+                "titulo": "Ocupación de aparcamientos públicos municipales",
+                "productor": "AyuntamientodeMálaga",
+                "categorias": [
+                    "Transport"
+                ],
+                "palabras_clave": [
+                    "Movilidad",
+                    "Transporte",
+                    "Málaga",
+                    "Ocupación",
+                    "Aparcamiento"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}

@@ -1,0 +1,353 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 66,
+                "id_urn": "urn:uuid:b89f8de6-5b33-4618-8cfc-2d2ee1af524a",
+                "titulo": "Residencial alquiler - Mataró ",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales inactivos"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 67,
+                "id_urn": "urn:uuid:971be568-f8a2-4817-8368-7d71c5b88f7c",
+                "titulo": "Residencial inactivos - Mataró ",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales inactivos"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 68,
+                "id_urn": "urn:uuid:0b41deff-fe68-4cea-baee-89b004301952",
+                "titulo": "Residencial venta - Mataró ",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales inactivos"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 69,
+                "id_urn": "urn:uuid:d1b4b4f4-e2f2-4ef0-b029-c29e45a99616",
+                "titulo": "Oficinas alquiler - Mataró ",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales inactivos"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 70,
+                "id_urn": "urn:uuid:f05a89f7-4678-4534-9608-02632108c7e6",
+                "titulo": "Oficinas inactivas - Mataró ",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales inactivos"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 71,
+                "id_urn": "urn:uuid:188f0401-ec75-4e69-bc97-f3eed91d160f",
+                "titulo": "Oficinas venta - Mataró ",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales inactivos"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 72,
+                "id_urn": "urn:uuid:5b8591e7-4c7b-492f-8e2f-9f820c8357b5",
+                "titulo": "Naves inactivas - Mataró",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales inactivos"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 73,
+                "id_urn": "urn:uuid:de59613b-47bb-4812-92a1-b3b0fa740ae2",
+                "titulo": "Naves alquiler - Mataró",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales inactivos"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 74,
+                "id_urn": "urn:uuid:e4028d24-56aa-4d57-b398-c9504ba95304",
+                "titulo": "Naves venta - Mataró",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales inactivos"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 75,
+                "id_urn": "urn:uuid:eecd1583-799b-46bf-8133-5f35aba36340",
+                "titulo": "Locales venta - Mataró",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales venta"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 76,
+                "id_urn": "urn:uuid:45ba3611-332f-4bc5-b170-1666b0da0d6c",
+                "titulo": "Locales alquiler - Mataró",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales alquiler"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    2.44463,
+                    41.53811
+                ]
+            },
+            "properties": {
+                "id_interno": 77,
+                "id_urn": "urn:uuid:807cb3e1-59cc-4e8a-9c57-e215635fe6be",
+                "titulo": "Locales inactivos - Mataró",
+                "productor": "Betipo SL",
+                "categorias": [
+                    "Commerce",
+                    "Economy",
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "Mataró",
+                    "Locales inactivos"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}

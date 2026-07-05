@@ -1,0 +1,60 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 32,
+                "id_urn": "urn:uuid:adb652af-a186-4d5e-9169-b8f5381a1191",
+                "titulo": "Aforo de vehículos 2026",
+                "productor": "Sociedad Ibérica de Construcciones Eléctricas SL",
+                "categorias": [
+                    "Transport",
+                    "Public Sector"
+                ],
+                "palabras_clave": [
+                    "aforo",
+                    "vehículo"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 33,
+                "id_urn": "urn:uuid:acf2a94f-8d59-4a0b-9ecd-897b2cc721da",
+                "titulo": "Aforos de vehículos",
+                "productor": "Sociedad Ibérica de Construcciones Eléctricas SL",
+                "categorias": [
+                    "Transport",
+                    "Public Sector"
+                ],
+                "palabras_clave": [
+                    "aforo",
+                    "bicicleta",
+                    "vehículo"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}

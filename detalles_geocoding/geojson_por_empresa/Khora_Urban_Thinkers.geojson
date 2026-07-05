@@ -1,0 +1,290 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.79035,
+                    40.28416
+                ]
+            },
+            "properties": {
+                "id_interno": 31,
+                "id_urn": "urn:uuid:11cefebd-c259-4cf3-af86-c6de73beb510",
+                "titulo": "Certificación energética de edificios de Fuenlabrada",
+                "productor": "Khora Urban Thinkers",
+                "categorias": [
+                    "Society and Wellfare",
+                    "Urban Planning and Infrastructures",
+                    "Housing",
+                    "Energy"
+                ],
+                "palabras_clave": [
+                    "CO2",
+                    "edificios",
+                    "catastro",
+                    "energía",
+                    "eficiencia energética",
+                    "Fuenlabrada",
+                    "certificación energética"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.79035,
+                    40.28416
+                ]
+            },
+            "properties": {
+                "id_interno": 51,
+                "id_urn": "urn:uuid:3852e6a6-7f64-4117-9a31-1f027e796d4e",
+                "titulo": "Usos en planta baja por edificio de Fuenlabrada",
+                "productor": "Khora Urban Thinkers",
+                "categorias": [
+                    "Commerce",
+                    "Economy"
+                ],
+                "palabras_clave": [
+                    "edificios",
+                    "catastro",
+                    "planta baja"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.79035,
+                    40.28416
+                ]
+            },
+            "properties": {
+                "id_interno": 52,
+                "id_urn": "urn:uuid:14b31a14-905d-487d-8782-74faeddd1e45",
+                "titulo": "Indicadores de Agenda Urbana de Fuenlabrada",
+                "productor": "Khora Urban Thinkers",
+                "categorias": [
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "fuenlabrada",
+                    "análisis urbano"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.79035,
+                    40.28416
+                ]
+            },
+            "properties": {
+                "id_interno": 53,
+                "id_urn": "urn:uuid:9135e8c1-fd30-457c-8c67-036ab571f63b",
+                "titulo": "Isovistas del centro urbano de Fuenlabrada",
+                "productor": "Khora Urban Thinkers",
+                "categorias": [
+                    "Urban Planning and Infrastructures",
+                    "Housing"
+                ],
+                "palabras_clave": [
+                    "fuenlabrada",
+                    "isovista",
+                    "análisis espacial",
+                    "isibilidad urbana"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.79035,
+                    40.28416
+                ]
+            },
+            "properties": {
+                "id_interno": 54,
+                "id_urn": "urn:uuid:769970b4-ba24-4663-b137-d789b7024ad9",
+                "titulo": "Sombras urbanas de Fuenlabrada",
+                "productor": "Khora Urban Thinkers",
+                "categorias": [
+                    "Environment",
+                    "Urban Planning and Infrastructures"
+                ],
+                "palabras_clave": [
+                    "fuenlabrada",
+                    "LiDAR",
+                    "soleamiento",
+                    "sombras"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.79035,
+                    40.28416
+                ]
+            },
+            "properties": {
+                "id_interno": 55,
+                "id_urn": "urn:uuid:bbbddd03-882f-4469-82e8-c373abc64d62",
+                "titulo": "Proximidad a equipamientos de Fuenlabrada",
+                "productor": "Khora Urban Thinkers",
+                "categorias": [
+                    "Society and Wellfare",
+                    "Public Sector"
+                ],
+                "palabras_clave": [
+                    "accesibilidad",
+                    "equipamientos",
+                    "proximidad"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.79035,
+                    40.28416
+                ]
+            },
+            "properties": {
+                "id_interno": 56,
+                "id_urn": "urn:uuid:4e67d69e-881b-42b0-84b3-3f2a30d7f923",
+                "titulo": "Peligrosidad por expansión de arcillas de Fuenlabrada",
+                "productor": "Khora Urban Thinkers",
+                "categorias": [
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "geología"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.79035,
+                    40.28416
+                ]
+            },
+            "properties": {
+                "id_interno": 57,
+                "id_urn": "urn:uuid:00d15a6f-7681-4246-887a-1c89c58b8df9",
+                "titulo": "Áreas con riesgo potencial significativo de inundación de Fuenlabrada",
+                "productor": "Khora Urban Thinkers",
+                "categorias": [
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "fuenlabrada",
+                    "climatología",
+                    "riesgo",
+                    "inundación"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.79035,
+                    40.28416
+                ]
+            },
+            "properties": {
+                "id_interno": 58,
+                "id_urn": "urn:uuid:7b2d5a30-f7c6-4976-8134-d8e9cdec0963",
+                "titulo": "Indicadores de Agenda Urbana de Fuenlabrada",
+                "productor": "Khora Urban Thinkers",
+                "categorias": [
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "fuenlabrada",
+                    "análisis urbano"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.79035,
+                    40.28416
+                ]
+            },
+            "properties": {
+                "id_interno": 63,
+                "id_urn": "urn:uuid:202706e0-f445-4bef-af8f-8deb4d49e8bb",
+                "titulo": "Potencial fotovoltaico edificios Fuenlabrada",
+                "productor": "Khora Urban Thinkers",
+                "categorias": [
+                    "Commerce",
+                    "Science and technology",
+                    "Urban Planning and Infrastructures",
+                    "Housing",
+                    "Energy"
+                ],
+                "palabras_clave": [
+                    "fotovoltaico",
+                    "fuenlabrada",
+                    "edificios",
+                    "smart cities"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}

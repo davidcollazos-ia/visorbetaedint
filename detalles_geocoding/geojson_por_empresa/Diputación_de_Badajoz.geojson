@@ -1,0 +1,271 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -6.97061,
+                    38.87789
+                ]
+            },
+            "properties": {
+                "id_interno": 10,
+                "id_urn": "urn:uuid:092e9d3c-78cf-4400-83f9-1c38ff7df1d9",
+                "titulo": "Gestión Inteligente de Playas - Sonómetros - Diputación de Badajoz",
+                "productor": "Diputación de Badajoz",
+                "categorias": [
+                    "Tourism",
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "playas",
+                    "smart"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -6.97061,
+                    38.87789
+                ]
+            },
+            "properties": {
+                "id_interno": 11,
+                "id_urn": "urn:uuid:a4b5c9ad-4657-410f-950c-0bfe3de6a857",
+                "titulo": "Gestión Inteligente de Playas - caudal y presencia - Diputación de Badajoz",
+                "productor": "Diputación de Badajoz",
+                "categorias": [
+                    "Tourism",
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "playas",
+                    "smart"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -6.97061,
+                    38.87789
+                ]
+            },
+            "properties": {
+                "id_interno": 12,
+                "id_urn": "urn:uuid:5be351ad-ad20-45ac-8f44-0815822cf942",
+                "titulo": "Gestión Inteligente de Playas - Boyas - Diputación de Badajoz",
+                "productor": "Diputación de Badajoz",
+                "categorias": [
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "playas",
+                    "smart"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -6.97061,
+                    38.87789
+                ]
+            },
+            "properties": {
+                "id_interno": 13,
+                "id_urn": "urn:uuid:d4991d04-dab9-441e-88e1-b34813d9b166",
+                "titulo": "Gestión Inteligente de Playas - Definición - Diputación de Badajoz",
+                "productor": "Diputación de Badajoz",
+                "categorias": [
+                    "Tourism",
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "playas",
+                    "smart"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -6.97061,
+                    38.87789
+                ]
+            },
+            "properties": {
+                "id_interno": 4,
+                "id_urn": "urn:uuid:75327638-bad8-48ae-a0c7-0aa4dce50d8f",
+                "titulo": "Potabilización 2025 - Diputación de Badajoz",
+                "productor": "Diputación de Badajoz",
+                "categorias": [
+                    "Urban Planning and Infrastructures"
+                ],
+                "palabras_clave": [
+                    "agua",
+                    "abastecimiento"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -6.97061,
+                    38.87789
+                ]
+            },
+            "properties": {
+                "id_interno": 5,
+                "id_urn": "urn:uuid:c4782274-a1df-4e6a-bd95-887795cb3380",
+                "titulo": "Depuradoras 2025 - Diputación de Badajoz",
+                "productor": "Diputación de Badajoz",
+                "categorias": [
+                    "Urban Planning and Infrastructures"
+                ],
+                "palabras_clave": [
+                    "agua",
+                    "edar",
+                    "saneamiento"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -6.97061,
+                    38.87789
+                ]
+            },
+            "properties": {
+                "id_interno": 6,
+                "id_urn": "urn:uuid:2e6c5f9f-8cb8-481b-a075-aff612486871",
+                "titulo": "Gestión Inteligente de Parking - Diputación de Badajoz",
+                "productor": "Diputación de Badajoz",
+                "categorias": [
+                    "Transport"
+                ],
+                "palabras_clave": [
+                    "parking",
+                    "smart"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -6.97061,
+                    38.87789
+                ]
+            },
+            "properties": {
+                "id_interno": 7,
+                "id_urn": "urn:uuid:da11cee2-d297-4bb8-a3aa-6ef1d4a96acd",
+                "titulo": "Gestión Inteligente de Parking - definición - Diputación de Badajoz",
+                "productor": "Diputación de Badajoz",
+                "categorias": [
+                    "Transport"
+                ],
+                "palabras_clave": [
+                    "parking",
+                    "smart"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -6.97061,
+                    38.87789
+                ]
+            },
+            "properties": {
+                "id_interno": 8,
+                "id_urn": "urn:uuid:63b65801-ffe3-4a09-bcec-eb4ab30aab67",
+                "titulo": "Gestión Inteligente de Playas - Residuos - Diputación de Badajoz",
+                "productor": "Diputación de Badajoz",
+                "categorias": [
+                    "Tourism",
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "playas",
+                    "smart"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -6.97061,
+                    38.87789
+                ]
+            },
+            "properties": {
+                "id_interno": 9,
+                "id_urn": "urn:uuid:0d3f3d4a-e377-45f8-a4a0-e90545dd7f1f",
+                "titulo": "Gestión Inteligente de Playas - estación meteorológica - Diputación de Badajoz",
+                "productor": "Diputación de Badajoz",
+                "categorias": [
+                    "Tourism",
+                    "Environment"
+                ],
+                "palabras_clave": [
+                    "playas",
+                    "smart"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Diccionario_Local",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}

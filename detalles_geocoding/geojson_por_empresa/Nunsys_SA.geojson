@@ -1,0 +1,33 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -3.70379,
+                    40.41678
+                ]
+            },
+            "properties": {
+                "id_interno": 78,
+                "id_urn": "urn:uuid:f91c47ed-ad65-4cc0-aa80-464344106158",
+                "titulo": "Muestra incidentes de ciberseguridad públicos en Hoteles de España",
+                "productor": "Nunsys S.A.",
+                "categorias": [
+                    "Tourism",
+                    "Safety"
+                ],
+                "palabras_clave": [
+                    "Ciberseguridad",
+                    "Hotel",
+                    "Incidentes"
+                ],
+                "estado_registro": "PUBLISHED",
+                "origen_geo": "Por_Clasificar_Defecto",
+                "timestamp_proceso": "2026-07-04 19:04:20"
+            }
+        }
+    ]
+}
